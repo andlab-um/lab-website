@@ -62,6 +62,9 @@
     - name: Shuo Zhang
       image: shuozhang.png
       content: Shuo Zhang is currently a third-year Ph.D. student in the lab. My main research interest is to apply machine learning models to explore the neural mechanisms of people's decision-making in complex processes (such as games). I received my master's and bachelor's degrees from the Southern University of Science and Technology, with a master's degree in electronic science and technology and a bachelor's degree in physics.
+    - name: Changlin Bai
+      image: baichanglin.png
+      content: Bai Changlin is a second-year PhD student in the Department of Psychology at the University of Macau. He received his bachelor's degree from Beijing Normal University and his master's degree from Shandong Normal University. His research focuses on the maintenance and updating of beliefs, and how beliefs shape subsequent decision-making and actions. He is particularly interested in the neural mechanisms underlying these processes and their implications in social contexts.
     - name: Xinze Wang
       image: xinzewang.png
       content: Xinze Wang is a second-year PhD student at the Centre for Cognitive and Brain Sciences at the University of Macau. He received his M.Sc. in Cognitive Neuroscience from the University of Macau. His research utilizes multimodal neuromodulation techniques to investigate the neural mechanisms underlying cognitive decision-making in social interaction contexts.
