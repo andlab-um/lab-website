@@ -9,6 +9,11 @@ permalink: /
 
 <h2 id="news">Welcome to our Lab</h2>
 
+**2026.12.01** Congratulations to ANDLab Ph.D. student Ms. Hu Keyu on successfully passing her doctoral dissertation defense! Lab members gathered for a celebratory dinner to honor her achievement and extend their warmest wishes for her future career.🎉
+<p>
+  <img src="{{ '/assets/images/news/120101.png' | relative_url }}" alt="Self–other neural representations and social anxiety" loading="lazy" width="600">
+  <img src="{{ '/assets/images/news/120102.png' | relative_url }}" alt="Self–other neural representations and social anxiety" loading="lazy" width="600">
+</p>
 
 **2026.11.04** ANDLab's work titled "Self-Other Neural Representational Distinction is Associated with Distorted Social Predictions in Social Anxiety" is accepted by *eLife*!
 
