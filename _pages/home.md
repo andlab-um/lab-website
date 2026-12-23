@@ -9,9 +9,9 @@ permalink: /
 
 <h2 id="news">Welcome to our Lab</h2>
 
-**2026.12.11** ANDLab's paper titled "A dual-adaptive framework of movie watching functional magnetic resonance imaging to understand the human mind" (by Eric Rui-Wen Wang and Haiyan Wu) has been published in *Brain-X*!
+**2026.12.11** ANDLab's work titled "A dual-adaptive framework of movie watching functional magnetic resonance imaging to understand the human mind" is published in *Brain-X*!
 
-Read the paper via [DOI](https://doi.org/10.1002/brx2.70062).
+[DOI](https://doi.org/10.1002/brx2.70062)
 
 
 **2026.12.01** Congratulations to ANDLab Ph.D. student Ms. Hu Keyu on successfully passing her doctoral dissertation defense! Lab members gathered for a celebratory dinner to honor her achievement and extend their warmest wishes for her future career.🎉
@@ -20,9 +20,10 @@ Read the paper via [DOI](https://doi.org/10.1002/brx2.70062).
   <img src="{{ '/assets/images/news/120102.png' | relative_url }}" alt="Self–other neural representations and social anxiety" loading="lazy" width="600">
 </p>
 
-**2026.11.21** ANDLab's paper titled "Unethical amnesia brain: Memory and metacognitive distortion induced by dishonesty" (by Xinyi Julia Xu, Dean Mobbs, and Haiyan Wu) has been accepted by *PLOS Biology*!
 
-Read the preprint on [bioRxiv](https://www.biorxiv.org/content/10.1101/2024.03.03.583239v1).
+**2026.11.21** ANDLab's work titled "Unethical amnesia brain: Memory and metacognitive distortion induced by dishonesty" is accepted by *PLOS Biology*!
+
+[Preprint](https://www.biorxiv.org/content/10.1101/2024.03.03.583239v1)
 
 
 **2026.11.04** ANDLab's work titled "Self-Other Neural Representational Distinction is Associated with Distorted Social Predictions in Social Anxiety" is accepted by *eLife*!
