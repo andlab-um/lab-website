@@ -32,23 +32,23 @@ permalink: /publication
 
 Wang, E. R. W., Jing, R., & Wu, H. (2026). **ANDrate toolbox: A tutorial for collecting behavioral data in naturalistic stimuli in a Python-based toolbox**. Psyarxiv. [[Preprint](https://osf.io/preprints/psyarxiv/j2fpy_v1){:target="_blank"}]
 
-
-Wang, E., Xu, X., & Wu, H. (2025).**The alternated brain states in resting state after immoral decisions**. bioRxiv. [[Preprint](https://www.biorxiv.org/cgi/content/short/2025.10.12.681853v1){:target="_blank"}]
+Wang, E., Xu, X., & Wu, H. (2025). **The alternated brain states in resting state after immoral decisions**. bioRxiv. [[Preprint](https://www.biorxiv.org/cgi/content/short/2025.10.12.681853v1){:target="_blank"}]
 
 Hu, K., Zhang, H., Cheng, J., Chen, Y., Zhang, X., Bai, C., Wang, F., Yao, Y., & Wu, H. (2025). **Intracranial Insights into the Developing Neural Basis of Moral Punishment**. bioRxiv. [[Preprint](https://www.biorxiv.org/cgi/content/short/2025.07.27.667012v1){:target="_blank"}]
 
+Zhang, S., Seak, L. C. U., Dolan, R. J., & Wu, H. (2025). **AI in the computation and regulation of social decision-making**. Psyarxiv. [[Preprint](https://doi.org/10.31234/osf.io/uf9g4_v1){:target="_blank"}]
 
-Zhang, S., Seak, L. C. U., Dolan, R. J., & Wu H. (2025). **AI in the computation and regulation of social decision-making**. Psyarxiv. [[Preprint](https://doi.org/10.31234/osf.io/uf9g4_v1){:target="_blank"}]
-
-Xu, X. J., Mobbs, D., & Wu, H. (2024). **Unethical amnesia brain: Memory and metacognitive distortion induced by dishonesty**. bioRxiv. [[Preprint](https://www.biorxiv.org/content/10.1101/2024.03.03.583239v1){:target="_blank"}]
-
-Zhang, S., Wu, H., Hu, K., Liu.Q., & Wu, H. (2023). **Irrelevant social comparison affects exploration of uncertainty and its association with subjective expectations**. Psyarxiv. [[Preprint](https://psyarxiv.com/74qvb/){:target="_blank"}]
+Zhang, S., Wu, H., Hu, K., Liu, Q., & Wu, H. (2023). **Irrelevant social comparison affects exploration of uncertainty and its association with subjective expectations**. Psyarxiv. [[Preprint](https://psyarxiv.com/74qvb/){:target="_blank"}]
 </section>
 
 <section id="2026" class="publication-year" markdown="1">
 ### 2026
 
-Qi, Y., Chen, Y., Hu, Y., Fan, Q., Wang, L., Yang, G., Hein, G., & Wu, H. (in press). **Self-Other Neural Representational Distinction is Associated with Distorted Social Predictions in Social Anxiety**. *eLife*. [[Preprint DOI](https://doi.org/10.64898/2026.10.29.762906){:target="_blank"}]
+Qi, Y., Chen, Y., Hu, Y., Fan, Q., Wang, L., Yang, G., Hein, G., & Wu, H. (2026). **Self-Other Neural Representational Distinction is Associated with Distorted Social Predictions in Social Anxiety**. *eLife* (accepted). [[Preprint DOI](https://doi.org/10.64898/2026.10.29.762906){:target="_blank"}]
+
+Xu, X. J., Mobbs, D., & Wu, H. (2026). **Unethical amnesia brain: Memory and metacognitive distortion induced by dishonesty**. *PLOS Biology* (accepted). [[Preprint DOI](https://www.biorxiv.org/content/10.1101/2024.03.03.583239v1){:target="_blank"}]
+
+Wang, E. R.-W., & Wu, H. (2026). **A dual-adaptive framework of movie watching functional magnetic resonance imaging to understand the human mind**. *Brain-X*, e70062. [[DOI](https://doi.org/10.1002/brx2.70062){:target="_blank"}]
 
 Li, Z., Ma, J., Yang, J., Yang, G., Liu, X., & Wu, H. (2026). **EEG Evidence of Decisions Under Social Influence and Ambiguity**. *NeuroImage*, 122063. [[DOI](https://doi.org/10.1016/j.neuroimage.2026.122063){:target="_blank"}]
 
@@ -56,7 +56,7 @@ Wang, R., Luo, Y., Wang, Y., Zhang, L., & Wu, H. (2026). **Towards Naturalistic 
 
 Chen, S., Li, B., He, C., Li, D., Wu, M., Shen, X., Wang, S., Wei, X., Wang, X., Wu, H., & Liu, Q. **An EEG Dataset for Multimodal Semantic Alignment and Neural Decoding during Reading and Listening**. *Scientific Data*. [[DOI](https://doi.org/10.1038/s41597-025-06466-8){:target="_blank"}]
 
-Leong, I. L., Wang X., & Wu, H. (2026). **Oxytocin’s impact on the social brain: Individual differences and context shape a core amygdala-mediated mechanism**. *Neuroscience & Biobehavioral Reviews*. [[DOI](https://doi.org/10.1016/j.neubiorev.2026.106566){:target="_blank"}]
+Leong, I. L., Wang, X., & Wu, H. (2026). **Oxytocin’s impact on the social brain: Individual differences and context shape a core amygdala-mediated mechanism**. *Neuroscience & Biobehavioral Reviews*, 106566. [[DOI](https://doi.org/10.1016/j.neubiorev.2026.106566){:target="_blank"}]
 
 Zhang, G., Zhang, S., & Wu, H. (2026). **AI-Augmented Computational Modeling of Human Behavior**. In: Xu, W. (eds) Handbook of Human-Centered Artificial Intelligence. Springer, Singapore. [[DOI](https://doi.org/10.1007/978-981-97-8440-0_111-1){:target="_blank"}]
 </section>
